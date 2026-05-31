@@ -1,0 +1,147 @@
+.report-header {
+  padding: 32px 40px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.report-header h1 {
+  margin: 0 0 4px;
+}
+
+.report-header p {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.report-summary {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.sum-item {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+  border-right: 1px solid var(--border);
+}
+
+.sum-item:last-child {
+  border-right: none;
+}
+
+.sum-n {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+.sum-l {
+  font-size: 12px;
+  color: var(--text);
+  margin-top: 2px;
+}
+
+.report-actions {
+  padding: 20px 40px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-back {
+  background: var(--border);
+  color: var(--text-h);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-print {
+  background: #0f6e56;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.report-table-wrap {
+  padding: 20px 40px;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.report-table th {
+  text-align: left;
+  font-size: 12px;
+  color: var(--text);
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.row-done {
+  background: #e8f8f1;
+  border-left: 4px solid #1d9e75;
+}
+
+.row-pending {
+  background: var(--bg);
+  border-left: 4px solid transparent;
+}
+
+.col-num {
+  padding: 12px 14px;
+  font-size: 13px;
+  color: var(--text);
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.col-name {
+  padding: 12px 14px;
+  vertical-align: top;
+}
+
+.poi-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.col-status {
+  padding: 12px 14px;
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.status-done {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d9e75;
+}
+
+.status-pending {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.report-footer {
+  padding: 20px 40px;
+  font-size: 12px;
+  color: var(--text);
+  border-top: 1px solid var(--border);
+}
+
+@media print {
+  .no-print {
+    display: none;
+  }
+}

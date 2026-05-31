@@ -1,0 +1,1420 @@
+{
+    "STOPS": [
+        {
+            "id": 35841,
+            "name": "Bjørvika – buss, retning vest",
+            "lat": 59.908211,
+            "lng": 10.756903
+        },
+        {
+            "id": 33134,
+            "name": "Arendalsgata – retning Nydalen/Kjelsås/Galgeberg",
+            "lat": 59.937378,
+            "lng": 10.757812
+        },
+        {
+            "id": 32794,
+            "name": "Homansbyen – trikk, retning Majorstuen",
+            "lat": 59.92264,
+            "lng": 10.72657
+        },
+        {
+            "id": 33182,
+            "name": "Badebakken – Retning Bjølsen",
+            "lat": 59.94577,
+            "lng": 10.760119
+        },
+        {
+            "id": 32797,
+            "name": "Homansbyen – trikk, retning sentrum",
+            "lat": 59.922478,
+            "lng": 10.726519
+        },
+        {
+            "id": 33111,
+            "name": "Lysaker stasjon – retning Fornebu",
+            "lat": 59.9132,
+            "lng": 10.638097
+        },
+        {
+            "id": 33571,
+            "name": "Mastemyr – retning Tårnåsen/Fløysbonn",
+            "lat": 59.815485,
+            "lng": 10.784527
+        },
+        {
+            "id": 33186,
+            "name": "IKEA Furuset – retning Helsfyr/Oslo bussterminal",
+            "lat": 59.934856,
+            "lng": 10.871556
+        },
+        {
+            "id": 33188,
+            "name": "Fyrstikktorget – Retning Hasle",
+            "lat": 59.914728,
+            "lng": 10.800864
+        },
+        {
+            "id": 33203,
+            "name": "Kværner – Retning sentrum",
+            "lat": 59.901995,
+            "lng": 10.787635
+        },
+        {
+            "id": 33572,
+            "name": "Nationaltheatret – plf A Retning vest",
+            "lat": 59.914791,
+            "lng": 10.732886
+        },
+        {
+            "id": 33112,
+            "name": "Rolfstangen – retning Grorud",
+            "lat": 59.892002,
+            "lng": 10.628267
+        },
+        {
+            "id": 33128,
+            "name": "Advokat Dehlis plass – retning Helsfyr/Kværnerbyen",
+            "lat": 59.939481,
+            "lng": 10.758877
+        },
+        {
+            "id": 33132,
+            "name": "Alexander Kiellands plass – Retning sentrum - plattform C",
+            "lat": 59.928635,
+            "lng": 10.74939
+        },
+        {
+            "id": 33179,
+            "name": "Arkitekt Rivertz plass – retning sentrum",
+            "lat": 59.933792,
+            "lng": 10.749414
+        },
+        {
+            "id": 33183,
+            "name": "Bjølsen – Retning Kværnerbyen/Helsfyr",
+            "lat": 59.942828,
+            "lng": 10.759628
+        },
+        {
+            "id": 33184,
+            "name": "Bjølsen – retning Kjelsås stasjon/Nydalen",
+            "lat": 59.942325,
+            "lng": 10.759657
+        },
+        {
+            "id": 33185,
+            "name": "Brynseng T – retning Brynsengveien",
+            "lat": 59.91,
+            "lng": 10.813484
+        },
+        {
+            "id": 33196,
+            "name": "Harald Hårdrådes plass – retning Oslo bussterminal",
+            "lat": 59.907661,
+            "lng": 10.773012
+        },
+        {
+            "id": 33202,
+            "name": "Helsfyr – i Etterstadsletta",
+            "lat": 59.912208,
+            "lng": 10.800231
+        },
+        {
+            "id": 33205,
+            "name": "Lodalen – Retning sentrum",
+            "lat": 59.903443,
+            "lng": 10.777709
+        },
+        {
+            "id": 33206,
+            "name": "Møllerveien – retning sentrum",
+            "lat": 59.920556,
+            "lng": 10.751262
+        },
+        {
+            "id": 33211,
+            "name": "Sagene – forrest Retning Uelands gate",
+            "lat": 59.93763,
+            "lng": 10.750736
+        },
+        {
+            "id": 33216,
+            "name": "Sagene – retning Arendalsgata",
+            "lat": 59.93755,
+            "lng": 10.751396
+        },
+        {
+            "id": 33217,
+            "name": "Sannergata – Retning Tjuvholmen",
+            "lat": 59.928443,
+            "lng": 10.759636
+        },
+        {
+            "id": 33218,
+            "name": "Sannergata – retning Ellingsrudåsen",
+            "lat": 59.92829,
+            "lng": 10.758963
+        },
+        {
+            "id": 33219,
+            "name": "Simensbråten – retning Tåsen",
+            "lat": 59.895487,
+            "lng": 10.78708
+        },
+        {
+            "id": 33225,
+            "name": "St. Hanshaugen – retning Nydalen",
+            "lat": 59.924574,
+            "lng": 10.739951
+        },
+        {
+            "id": 33226,
+            "name": "Telthusbakken – Retning A. Kiellands plass",
+            "lat": 59.924563,
+            "lng": 10.750618
+        },
+        {
+            "id": 33234,
+            "name": "Telthusbakken – Retning sentrum",
+            "lat": 59.924566,
+            "lng": 10.750396
+        },
+        {
+            "id": 33235,
+            "name": "Torshov – Retning Skøyen",
+            "lat": 59.935168,
+            "lng": 10.76445
+        },
+        {
+            "id": 33236,
+            "name": "Torshovparken – Retning Galgeberg/Bygdøy",
+            "lat": 59.933277,
+            "lng": 10.76878
+        },
+        {
+            "id": 33522,
+            "name": "Storo – retning Simensbråten/Brynseng",
+            "lat": 59.945688,
+            "lng": 10.778886
+        },
+        {
+            "id": 33266,
+            "name": "Stensberggata – retning Helsfyr",
+            "lat": 59.921978,
+            "lng": 10.741306
+        },
+        {
+            "id": 32792,
+            "name": "Frydenlund",
+            "lat": 59.9209,
+            "lng": 10.733122
+        },
+        {
+            "id": 32798,
+            "name": "Oslo Hospital – trikk, retning Ljabru",
+            "lat": 59.903115,
+            "lng": 10.767428
+        },
+        {
+            "id": 35629,
+            "name": "Grefsen stasjon – Plf Retning Sinsen",
+            "lat": 59.941855,
+            "lng": 10.781399
+        },
+        {
+            "id": 33543,
+            "name": "Wessels plass – Retning Jernbanetorget",
+            "lat": 59.912175,
+            "lng": 10.738983
+        },
+        {
+            "id": 35741,
+            "name": "Majorstuen – retning Homansbyen",
+            "lat": 59.928533,
+            "lng": 10.716329
+        },
+        {
+            "id": 32597,
+            "name": "Jernbanetorget – Plf B - refuge Retning vest",
+            "lat": 59.911401,
+            "lng": 10.749827
+        },
+        {
+            "id": 33391,
+            "name": "Fornebu vest – Retning Lysaker",
+            "lat": 59.89374,
+            "lng": 10.622918
+        },
+        {
+            "id": 33274,
+            "name": "Blystadlia",
+            "lat": 59.93112,
+            "lng": 11.034527
+        },
+        {
+            "id": 32637,
+            "name": "Lakkegata skole – trikk, retning sentrum",
+            "lat": 59.920527,
+            "lng": 10.768184
+        },
+        {
+            "id": 33070,
+            "name": "Kolsås – retning sentrum",
+            "lat": 59.91441,
+            "lng": 10.500545
+        },
+        {
+            "id": 33066,
+            "name": "Heer – retning Oslo bussterminal",
+            "lat": 59.685394,
+            "lng": 10.66107
+        },
+        {
+            "id": 32575,
+            "name": "Grefsen stadion – trikk, retning Majorstuen",
+            "lat": 59.960278,
+            "lng": 10.784532
+        },
+        {
+            "id": 33052,
+            "name": "Hauger – retning Oslo bussterminal og Sandvika",
+            "lat": 59.911226,
+            "lng": 10.507476
+        },
+        {
+            "id": 30223,
+            "name": "Ahus – retning Oslo bussterminal/Vallerudtoppen",
+            "lat": 59.933351,
+            "lng": 10.993506
+        },
+        {
+            "id": 30222,
+            "name": "Abbediengen – retning Skøyen",
+            "lat": 59.925238,
+            "lng": 10.667464
+        },
+        {
+            "id": 32726,
+            "name": "Middelalderparken – Trikk retning sentrum",
+            "lat": 59.906335,
+            "lng": 10.764289
+        },
+        {
+            "id": 32496,
+            "name": "Ahus – retning Lillestrøm",
+            "lat": 59.933382,
+            "lng": 10.993959
+        },
+        {
+            "id": 32756,
+            "name": "Sofienberg – trikk, retning Rikshospitalet",
+            "lat": 59.922876,
+            "lng": 10.771481
+        },
+        {
+            "id": 32584,
+            "name": "Grefsenveien – trikk, retning Torshov",
+            "lat": 59.942484,
+            "lng": 10.772974
+        },
+        {
+            "id": 35063,
+            "name": "Forskningsparken T – refuge Retning Rikshospitalet",
+            "lat": 59.943936,
+            "lng": 10.720757
+        },
+        {
+            "id": 32722,
+            "name": "Middelalderparken – Trikk retning Ljabru",
+            "lat": 59.906166,
+            "lng": 10.764767
+        },
+        {
+            "id": 33539,
+            "name": "Vika atrium – retning Oslo bussterminal",
+            "lat": 59.910762,
+            "lng": 10.722139
+        },
+        {
+            "id": 32748,
+            "name": "Skillebekk – Retning Skarpsno",
+            "lat": 59.912849,
+            "lng": 10.710892
+        },
+        {
+            "id": 33551,
+            "name": "Økern T – Plf. B, retning øst",
+            "lat": 59.92824,
+            "lng": 10.806886
+        },
+        {
+            "id": 35072,
+            "name": "Forskningsparken T – refuge Retning Sognsveien",
+            "lat": 59.943674,
+            "lng": 10.721074
+        },
+        {
+            "id": 32770,
+            "name": "Sæter – Retning sentrum",
+            "lat": 59.861473,
+            "lng": 10.798708
+        },
+        {
+            "id": 33535,
+            "name": "Vestre Aker kirke – retning Majorstuen",
+            "lat": 59.934305,
+            "lng": 10.727967
+        },
+        {
+            "id": 32776,
+            "name": "Torshov – trikk, retning Storo",
+            "lat": 59.934809,
+            "lng": 10.764802
+        },
+        {
+            "id": 33401,
+            "name": "Frydenlundsgata – retning Lillestrøm/Kjeller",
+            "lat": 59.948824,
+            "lng": 11.011015
+        },
+        {
+            "id": 33540,
+            "name": "Vøyenenga – Retning Sandvika",
+            "lat": 59.907462,
+            "lng": 10.476727
+        },
+        {
+            "id": 32750,
+            "name": "Skillebekk – Retning Solli",
+            "lat": 59.912769,
+            "lng": 10.711401
+        },
+        {
+            "id": 33393,
+            "name": "Forskningsparken – retning Oslo bussterminal",
+            "lat": 59.973931,
+            "lng": 11.045806
+        },
+        {
+            "id": 33295,
+            "name": "Falck Ytters plass – Retning Alexander Kiellands plass",
+            "lat": 59.925762,
+            "lng": 10.744833
+        },
+        {
+            "id": 32744,
+            "name": "Sinsenterrassen – refuge Retning sentrum",
+            "lat": 59.934,
+            "lng": 10.77898
+        },
+        {
+            "id": 32754,
+            "name": "Sofienberg – trikk, retning Sinsen - Grefsen st",
+            "lat": 59.923129,
+            "lng": 10.772057
+        },
+        {
+            "id": 33406,
+            "name": "Holmlia stasjon – retning Grorud/Jernbanetorget/Bjørndal",
+            "lat": 59.835056,
+            "lng": 10.796361
+        },
+        {
+            "id": 33484,
+            "name": "Jernbanetorget – Plf N - Retning øst",
+            "lat": 59.909041,
+            "lng": 10.749527
+        },
+        {
+            "id": 32736,
+            "name": "Sandaker senter – trikk, retning Storo",
+            "lat": 59.938829,
+            "lng": 10.768672
+        },
+        {
+            "id": 33476,
+            "name": "IT Fornebu – Retning Lysaker",
+            "lat": 59.895776,
+            "lng": 10.626089
+        },
+        {
+            "id": 32737,
+            "name": "Sandaker senter – trikk, retning Torshov",
+            "lat": 59.938668,
+            "lng": 10.768366
+        },
+        {
+            "id": 35094,
+            "name": "Grefsenveien – trikk, retning Storo",
+            "lat": 59.942852,
+            "lng": 10.773656
+        },
+        {
+            "id": 33527,
+            "name": "Ullevål stadion – retning Simensbråten",
+            "lat": 59.949775,
+            "lng": 10.732065
+        },
+        {
+            "id": 33496,
+            "name": "Majorstuen – retning Skøyen/Fornebu",
+            "lat": 59.929712,
+            "lng": 10.717431
+        },
+        {
+            "id": 33538,
+            "name": "Vika atrium – Retning Filipstad/Sandvika",
+            "lat": 59.910836,
+            "lng": 10.723177
+        },
+        {
+            "id": 32509,
+            "name": "Bjørvika – trikk, retning Ljabru",
+            "lat": 59.907995,
+            "lng": 10.75709
+        },
+        {
+            "id": 32504,
+            "name": "Alna senter – retning Helsfyr",
+            "lat": 59.927892,
+            "lng": 10.846872
+        },
+        {
+            "id": 32731,
+            "name": "Ruseløkka – trikk, retning Majorstuen",
+            "lat": 59.912811,
+            "lng": 10.724306
+        },
+        {
+            "id": 32520,
+            "name": "Bogstadveien – trikk, retning sentrum",
+            "lat": 59.926092,
+            "lng": 10.72165
+        },
+        {
+            "id": 32732,
+            "name": "Ruseløkka – trikk, retning Kjelsås",
+            "lat": 59.912914,
+            "lng": 10.723912
+        },
+        {
+            "id": 32625,
+            "name": "Kjelsås – retning sentrum",
+            "lat": 59.964191,
+            "lng": 10.784739
+        },
+        {
+            "id": 32786,
+            "name": "Øvre Slottsgate – Retning vest",
+            "lat": 59.911881,
+            "lng": 10.74152
+        },
+        {
+            "id": 32768,
+            "name": "Solli – trikk, retning sentrum",
+            "lat": 59.914885,
+            "lng": 10.719338
+        },
+        {
+            "id": 32743,
+            "name": "Sinsenkrysset – trikk, retning Carl Berners pl",
+            "lat": 59.938979,
+            "lng": 10.783532
+        },
+        {
+            "id": 32775,
+            "name": "Thune – trikk, retning sentrum",
+            "lat": 59.92172,
+            "lng": 10.687906
+        },
+        {
+            "id": 32774,
+            "name": "Thune – trikk, retning Skøyen",
+            "lat": 59.922003,
+            "lng": 10.687388
+        },
+        {
+            "id": 32729,
+            "name": "Niels Juels gate – trikk, retning Frogner",
+            "lat": 59.916368,
+            "lng": 10.715224
+        },
+        {
+            "id": 33390,
+            "name": "Fjerdingby – retning Enebakk",
+            "lat": 59.922159,
+            "lng": 11.071928
+        },
+        {
+            "id": 33399,
+            "name": "Frogner stadion – buss, retning Majorstuen",
+            "lat": 59.927204,
+            "lng": 10.712748
+        },
+        {
+            "id": 32898,
+            "name": "Furulund – Retning Skøyen",
+            "lat": 59.920339,
+            "lng": 10.650599
+        },
+        {
+            "id": 33294,
+            "name": "Etterstad skole – retning Nydalen T",
+            "lat": 59.910032,
+            "lng": 10.795489
+        },
+        {
+            "id": 35446,
+            "name": "Holbergs plass – trikk, retning sentrum",
+            "lat": 59.918563,
+            "lng": 10.734496
+        },
+        {
+            "id": 32535,
+            "name": "Dronningens gate – Retning vest",
+            "lat": 59.910587,
+            "lng": 10.74681
+        },
+        {
+            "id": 32876,
+            "name": "Holbergs plass – trikk, retning Bislett",
+            "lat": 59.918838,
+            "lng": 10.734592
+        },
+        {
+            "id": 32554,
+            "name": "Ekebergparken – Plf Retning sentrum",
+            "lat": 59.897758,
+            "lng": 10.759982
+        },
+        {
+            "id": 32803,
+            "name": "Adamstuen – refuge retning Rikshospitalet",
+            "lat": 59.932834,
+            "lng": 10.734882
+        },
+        {
+            "id": 32787,
+            "name": "Øvre Slottsgate – Retning øst",
+            "lat": 59.911694,
+            "lng": 10.741949
+        },
+        {
+            "id": 33063,
+            "name": "Hausmanns bru – retning sentrum",
+            "lat": 59.914362,
+            "lng": 10.759633
+        },
+        {
+            "id": 32810,
+            "name": "Frogner plass – trikk, retning Majorstuen",
+            "lat": 59.922618,
+            "lng": 10.705042
+        },
+        {
+            "id": 32780,
+            "name": "Torshov – trikk, retning sentrum",
+            "lat": 59.934469,
+            "lng": 10.764346
+        },
+        {
+            "id": 32877,
+            "name": "John Colletts plass – retning Sognsveien",
+            "lat": 59.940209,
+            "lng": 10.729252
+        },
+        {
+            "id": 33407,
+            "name": "Holmlia stasjon",
+            "lat": 59.834914,
+            "lng": 10.796653
+        },
+        {
+            "id": 32882,
+            "name": "Ullevål sykehus – retning Grefsen stasjon",
+            "lat": 59.936122,
+            "lng": 10.732079
+        },
+        {
+            "id": 32886,
+            "name": "Vigelandsparken – refuge Retning Frogner plass",
+            "lat": 59.924676,
+            "lng": 10.708274
+        },
+        {
+            "id": 32884,
+            "name": "Vigelandsparken – refuge Retning Majorstuen",
+            "lat": 59.924449,
+            "lng": 10.708009
+        },
+        {
+            "id": 35906,
+            "name": "Alexander Kiellands plass – retning Tåsen/Kjelsås - plattform D",
+            "lat": 59.928867,
+            "lng": 10.749631
+        },
+        {
+            "id": 33553,
+            "name": "Vigelandsparken – Retning Majorstuen",
+            "lat": 59.924676,
+            "lng": 10.708575
+        },
+        {
+            "id": 33257,
+            "name": "Københavngata – Retning Skøyen/Tjuvholmen",
+            "lat": 59.929262,
+            "lng": 10.769448
+        },
+        {
+            "id": 33265,
+            "name": "Oslo gate – retning Galgeberg",
+            "lat": 59.90832,
+            "lng": 10.769359
+        },
+        {
+            "id": 32926,
+            "name": "Schous plass – trikk, retning Kjelsås",
+            "lat": 59.920944,
+            "lng": 10.75937
+        },
+        {
+            "id": 33093,
+            "name": "Rykkinn senter",
+            "lat": 59.924684,
+            "lng": 10.487376
+        },
+        {
+            "id": 33388,
+            "name": "Fayes gate – retning Skøyen/Fornebu",
+            "lat": 59.935245,
+            "lng": 10.74317
+        },
+        {
+            "id": 32508,
+            "name": "Bjerke – nordsiden retning Sinsen",
+            "lat": 59.942633,
+            "lng": 10.807513
+        },
+        {
+            "id": 33101,
+            "name": "Toppåsveien – retning Oslo bussterminal/Sandvika",
+            "lat": 59.908058,
+            "lng": 10.512615
+        },
+        {
+            "id": 33392,
+            "name": "Fornebuparken – Retning Lysaker",
+            "lat": 59.903254,
+            "lng": 10.627379
+        },
+        {
+            "id": 33104,
+            "name": "Ullevål stadion – retning Lysaker",
+            "lat": 59.949438,
+            "lng": 10.729877
+        },
+        {
+            "id": 33395,
+            "name": "Frogner plass – retning Galgeberg",
+            "lat": 59.921915,
+            "lng": 10.704946
+        },
+        {
+            "id": 32519,
+            "name": "Bogstadveien – trikk, retning Majorstuen",
+            "lat": 59.926357,
+            "lng": 10.721398
+        },
+        {
+            "id": 32521,
+            "name": "Bråten – Plf Retning sentrum",
+            "lat": 59.867104,
+            "lng": 10.792584
+        },
+        {
+            "id": 33108,
+            "name": "Valler skole – retning Sandvika/Oslo bussterminal",
+            "lat": 59.899758,
+            "lng": 10.526788
+        },
+        {
+            "id": 32530,
+            "name": "Carl Berners plass – trikk, retning Sinsen",
+            "lat": 59.927058,
+            "lng": 10.776947
+        },
+        {
+            "id": 33109,
+            "name": "Ås videregående skole – Retning Ski",
+            "lat": 59.664502,
+            "lng": 10.796709
+        },
+        {
+            "id": 33110,
+            "name": "Ås videregående skole – retning Drøbak",
+            "lat": 59.664712,
+            "lng": 10.796414
+        },
+        {
+            "id": 33403,
+            "name": "Galgeberg – retning Oslo bussterminal",
+            "lat": 59.907649,
+            "lng": 10.781102
+        },
+        {
+            "id": 32531,
+            "name": "Carl Berners plass – trikk, retning sentrum",
+            "lat": 59.926555,
+            "lng": 10.776405
+        },
+        {
+            "id": 33405,
+            "name": "Hagan – retning Lørenskog/Oslo bussterminal",
+            "lat": 59.997284,
+            "lng": 10.917141
+        },
+        {
+            "id": 32540,
+            "name": "Dronningens gate – Retning øst",
+            "lat": 59.910434,
+            "lng": 10.74715
+        },
+        {
+            "id": 32870,
+            "name": "Frogner plass – trikk, retning Elisenberg",
+            "lat": 59.922475,
+            "lng": 10.704841
+        },
+        {
+            "id": 32880,
+            "name": "Ullevål sykehus – retning Rikshospitalet",
+            "lat": 59.936349,
+            "lng": 10.731934
+        },
+        {
+            "id": 32590,
+            "name": "Holtet – Plf Retning Ljabru",
+            "lat": 59.882222,
+            "lng": 10.78321
+        },
+        {
+            "id": 35082,
+            "name": "Gaustadalléen – Retning Forskningsparken",
+            "lat": 59.945547,
+            "lng": 10.717453
+        },
+        {
+            "id": 32596,
+            "name": "Holtet – Plf Retning sentrum",
+            "lat": 59.882441,
+            "lng": 10.783111
+        },
+        {
+            "id": 32600,
+            "name": "Jernbanetorget – Plf C - refuge Retning øst",
+            "lat": 59.911733,
+            "lng": 10.750296
+        },
+        {
+            "id": 33475,
+            "name": "Høvik kirke – retning Rykkinn/Høvik",
+            "lat": 59.898674,
+            "lng": 10.577283
+        },
+        {
+            "id": 35095,
+            "name": "Jernbanetorget – Plf P – Retning vest",
+            "lat": 59.909486,
+            "lng": 10.748067
+        },
+        {
+            "id": 32606,
+            "name": "Jernbanetorget – Plf E - trikk, retning Grønland",
+            "lat": 59.912235,
+            "lng": 10.750176
+        },
+        {
+            "id": 32607,
+            "name": "Jernbanetorget – Plf F - trikk, retning Stortorvet",
+            "lat": 59.912325,
+            "lng": 10.749612
+        },
+        {
+            "id": 33477,
+            "name": "Jakob kirke – retning Tåsen",
+            "lat": 59.918179,
+            "lng": 10.753692
+        },
+        {
+            "id": 33478,
+            "name": "Jernbanetorget – Plf. A - retning vest",
+            "lat": 59.911425,
+            "lng": 10.749736
+        },
+        {
+            "id": 33481,
+            "name": "Jernbanetorget – Plf. D - ved RuterS, retning øst",
+            "lat": 59.911701,
+            "lng": 10.750412
+        },
+        {
+            "id": 32908,
+            "name": "Lakkegata skole – trikk, retning Carl Berners plass",
+            "lat": 59.920674,
+            "lng": 10.768675
+        },
+        {
+            "id": 33485,
+            "name": "Kalbakkveien – Retning Veitvet",
+            "lat": 59.951637,
+            "lng": 10.864872
+        },
+        {
+            "id": 32622,
+            "name": "Kastellet – plf. retning sentrum",
+            "lat": 59.871193,
+            "lng": 10.790315
+        },
+        {
+            "id": 33487,
+            "name": "Kvadraturen – Retning vest",
+            "lat": 59.910232,
+            "lng": 10.74512
+        },
+        {
+            "id": 32636,
+            "name": "Kjelsåsalléen – trikk, retning sentrum",
+            "lat": 59.962988,
+            "lng": 10.783955
+        },
+        {
+            "id": 33489,
+            "name": "Kvadraturen – Retning øst",
+            "lat": 59.910564,
+            "lng": 10.743312
+        },
+        {
+            "id": 33490,
+            "name": "Lilløyveien – retning E18",
+            "lat": 59.906666,
+            "lng": 10.629356
+        },
+        {
+            "id": 33491,
+            "name": "Lindern – retning Helsfyr",
+            "lat": 59.934673,
+            "lng": 10.743755
+        },
+        {
+            "id": 28052,
+            "name": "Bjørvika – trikk, retning vest",
+            "lat": 59.908175,
+            "lng": 10.756653
+        },
+        {
+            "id": 32923,
+            "name": "Nationaltheatret – Plf B refuge Retning vest",
+            "lat": 59.914705,
+            "lng": 10.732822
+        },
+        {
+            "id": 33497,
+            "name": "Marienlyst – Retning Ullevål",
+            "lat": 59.932389,
+            "lng": 10.724553
+        },
+        {
+            "id": 33498,
+            "name": "Middelalderparken – Buss fra sentrum",
+            "lat": 59.906112,
+            "lng": 10.764716
+        },
+        {
+            "id": 33499,
+            "name": "Middelalderparken – Buss retning Bjørvika",
+            "lat": 59.90642,
+            "lng": 10.764182
+        },
+        {
+            "id": 33500,
+            "name": "Mortensrud T – retning Seterbråten",
+            "lat": 59.849466,
+            "lng": 10.829304
+        },
+        {
+            "id": 33501,
+            "name": "Mortensrud T – retning Jernbanetorget",
+            "lat": 59.849831,
+            "lng": 10.828853
+        },
+        {
+            "id": 33502,
+            "name": "Møllerveien – retning Alexander Kiellands plass",
+            "lat": 59.920947,
+            "lng": 10.751485
+        },
+        {
+            "id": 33503,
+            "name": "Nationaltheatret – Retning Lysaker",
+            "lat": 59.914094,
+            "lng": 10.730319
+        },
+        {
+            "id": 33504,
+            "name": "Nationaltheatret",
+            "lat": 59.915964,
+            "lng": 10.733618
+        },
+        {
+            "id": 33506,
+            "name": "Radiumhospitalet – Retning Simensbråten",
+            "lat": 59.928838,
+            "lng": 10.659804
+        },
+        {
+            "id": 33507,
+            "name": "Rosenhoff – buss, retning Sinsen",
+            "lat": 59.930442,
+            "lng": 10.778288
+        },
+        {
+            "id": 33508,
+            "name": "Rosenhoff – buss, retning sentrum",
+            "lat": 59.930229,
+            "lng": 10.778122
+        },
+        {
+            "id": 33509,
+            "name": "Røa T – retning Tjuvholmen",
+            "lat": 59.946725,
+            "lng": 10.642603
+        },
+        {
+            "id": 33510,
+            "name": "Sinsen T – retning Grorud",
+            "lat": 59.936203,
+            "lng": 10.7824
+        },
+        {
+            "id": 33512,
+            "name": "Sinsenkrysset – retning Oslo bussterminal",
+            "lat": 59.93816,
+            "lng": 10.785559
+        },
+        {
+            "id": 33513,
+            "name": "Sinsenkrysset – retning Aker sykehus",
+            "lat": 59.938119,
+            "lng": 10.786673
+        },
+        {
+            "id": 33514,
+            "name": "Sjølyst – retning Vækerø etter rundkjøringen",
+            "lat": 59.921284,
+            "lng": 10.675004
+        },
+        {
+            "id": 33515,
+            "name": "Sjøskogen – retning Drøbak/Nesodden",
+            "lat": 59.737594,
+            "lng": 10.764295
+        },
+        {
+            "id": 33516,
+            "name": "Sjøskogen – retning Oslo",
+            "lat": 59.737106,
+            "lng": 10.762079
+        },
+        {
+            "id": 33517,
+            "name": "Skedsmokorset – retning Oslo",
+            "lat": 60.003998,
+            "lng": 11.032575
+        },
+        {
+            "id": 33518,
+            "name": "Skøyen stasjon – retning Vækerø",
+            "lat": 59.922145,
+            "lng": 10.67873
+        },
+        {
+            "id": 33519,
+            "name": "Solli – Retning Helsfyr",
+            "lat": 59.915259,
+            "lng": 10.717343
+        },
+        {
+            "id": 33520,
+            "name": "Stasjonsveien – retning Oslo bussterminal/Vallerudtoppen",
+            "lat": 59.945411,
+            "lng": 11.006404
+        },
+        {
+            "id": 33521,
+            "name": "Storo – buss, retning Kjelsås og Solemskogen",
+            "lat": 59.945238,
+            "lng": 10.778639
+        },
+        {
+            "id": 33254,
+            "name": "Alexander Kiellands plass – Retning St. Hanshaugen - Plattform B",
+            "lat": 59.927867,
+            "lng": 10.748896
+        },
+        {
+            "id": 33256,
+            "name": "Galgeberg – retning Etterstad",
+            "lat": 59.907843,
+            "lng": 10.782215
+        },
+        {
+            "id": 33525,
+            "name": "Strømmen stasjon – Retning Nittedal",
+            "lat": 59.948911,
+            "lng": 11.001979
+        },
+        {
+            "id": 33532,
+            "name": "Veitvet – Retning Bjerke",
+            "lat": 59.945286,
+            "lng": 10.843337
+        },
+        {
+            "id": 33536,
+            "name": "Vestre Aker kirke – retning Ullevål sykehus",
+            "lat": 59.935242,
+            "lng": 10.730628
+        },
+        {
+            "id": 33273,
+            "name": "Blakstad bussterminal",
+            "lat": 59.819264,
+            "lng": 10.465262
+        },
+        {
+            "id": 33275,
+            "name": "Bærums verk – Retning Gullhaug",
+            "lat": 59.941887,
+            "lng": 10.503045
+        },
+        {
+            "id": 33542,
+            "name": "Wessels plass – Retning Nationaltheatret",
+            "lat": 59.91229,
+            "lng": 10.739278
+        },
+        {
+            "id": 32715,
+            "name": "Lille Frogner allé – trikk, retning Frogner plass",
+            "lat": 59.918026,
+            "lng": 10.712142
+        },
+        {
+            "id": 33544,
+            "name": "Økern T – Plf. A, retning vest/mot sentrum",
+            "lat": 59.928403,
+            "lng": 10.807017
+        },
+        {
+            "id": 32717,
+            "name": "Ljabru – påst. Plf Retning sentrum",
+            "lat": 59.854084,
+            "lng": 10.800381
+        },
+        {
+            "id": 33281,
+            "name": "Bærums verk – Retning Oslo bussterminal",
+            "lat": 59.941952,
+            "lng": 10.502841
+        },
+        {
+            "id": 33282,
+            "name": "Carl Berners plass – buss, retning Sinsen",
+            "lat": 59.926775,
+            "lng": 10.77674
+        },
+        {
+            "id": 33283,
+            "name": "Carl Berners plass – Retning Københavngata",
+            "lat": 59.926625,
+            "lng": 10.775209
+        },
+        {
+            "id": 32720,
+            "name": "Majorstuen – retning Frogner",
+            "lat": 59.928682,
+            "lng": 10.71605
+        },
+        {
+            "id": 33552,
+            "name": "Telenor Fornebu – bakerst Retning Lysaker",
+            "lat": 59.900456,
+            "lng": 10.625705
+        },
+        {
+            "id": 33291,
+            "name": "Carl Berners plass – buss, retning sentrum",
+            "lat": 59.926789,
+            "lng": 10.77659
+        },
+        {
+            "id": 33293,
+            "name": "Dælenenga – Retning Bygdøy",
+            "lat": 59.928045,
+            "lng": 10.766307
+        },
+        {
+            "id": 32730,
+            "name": "Niels Juels gate – trikk, retning Solli",
+            "lat": 59.916319,
+            "lng": 10.71505
+        },
+        {
+            "id": 33560,
+            "name": "Ullevål sykehus – retning Ullevål hageby",
+            "lat": 59.936362,
+            "lng": 10.732071
+        },
+        {
+            "id": 33564,
+            "name": "Storo – trikk, retning Torshov",
+            "lat": 59.945258,
+            "lng": 10.77824
+        },
+        {
+            "id": 33013,
+            "name": "Aker sykehus – retning Bjerke",
+            "lat": 59.940518,
+            "lng": 10.797257
+        },
+        {
+            "id": 32747,
+            "name": "Skarpsno – trikk, retning Ljabru",
+            "lat": 59.914234,
+            "lng": 10.702529
+        },
+        {
+            "id": 33015,
+            "name": "Aker sykehus – retning Sinsen",
+            "lat": 59.940943,
+            "lng": 10.797761
+        },
+        {
+            "id": 33017,
+            "name": "Dyrløkke – retning Ski/Drøbak",
+            "lat": 59.673716,
+            "lng": 10.65559
+        },
+        {
+            "id": 33018,
+            "name": "Dyrløkke – Retning Oslo/Nesodden",
+            "lat": 59.673882,
+            "lng": 10.655692
+        },
+        {
+            "id": 33020,
+            "name": "Gaustad – Retning Lysaker/Fornebu/Skøyen",
+            "lat": 59.946275,
+            "lng": 10.712212
+        },
+        {
+            "id": 33024,
+            "name": "Gaustad – Retning Simensbråten/Brynseng/Øvre Sogn",
+            "lat": 59.945545,
+            "lng": 10.716029
+        },
+        {
+            "id": 32762,
+            "name": "Solli – trikk, retning vest",
+            "lat": 59.91482,
+            "lng": 10.718646
+        },
+        {
+            "id": 32769,
+            "name": "Sportsplassen – retning sentrum",
+            "lat": 59.886099,
+            "lng": 10.774246
+        },
+        {
+            "id": 32773,
+            "name": "Sørli – plf Retning sentrum",
+            "lat": 59.874883,
+            "lng": 10.787212
+        },
+        {
+            "id": 32781,
+            "name": "Tullinløkka – Retning Holbergs plass",
+            "lat": 59.916885,
+            "lng": 10.737108
+        },
+        {
+            "id": 33060,
+            "name": "Hausmanns bru – retning Carl Berners plass",
+            "lat": 59.914722,
+            "lng": 10.760357
+        },
+        {
+            "id": 33081,
+            "name": "Lysaker stasjon – Retning vest grønne",
+            "lat": 59.913177,
+            "lng": 10.6373
+        },
+        {
+            "id": 32497,
+            "name": "Ask terminal",
+            "lat": 60.071914,
+            "lng": 11.034417
+        },
+        {
+            "id": 32807,
+            "name": "Adamstuen – refuge retning Grefsen stasjon",
+            "lat": 59.932639,
+            "lng": 10.734627
+        },
+        {
+            "id": 32887,
+            "name": "Aker brygge – retning Majorstuen",
+            "lat": 59.91095,
+            "lng": 10.729659
+        },
+        {
+            "id": 32890,
+            "name": "Aker brygge – retning Kjelsås",
+            "lat": 59.911063,
+            "lng": 10.730142
+        },
+        {
+            "id": 32891,
+            "name": "Kontraskjæret – refuge Retning Akersgata",
+            "lat": 59.910796,
+            "lng": 10.736022
+        },
+        {
+            "id": 32892,
+            "name": "Kontraskjæret – refuge Retning Aker brygge",
+            "lat": 59.910985,
+            "lng": 10.735536
+        },
+        {
+            "id": 32909,
+            "name": "Lilleaker – Trikk retning Skøyen",
+            "lat": 59.920716,
+            "lng": 10.6366
+        },
+        {
+            "id": 32950,
+            "name": "Badebakken – Retning Korsvoll",
+            "lat": 59.945641,
+            "lng": 10.760306
+        },
+        {
+            "id": 32952,
+            "name": "Etterstad vest – retning Helsfyr",
+            "lat": 59.906956,
+            "lng": 10.796945
+        },
+        {
+            "id": 32953,
+            "name": "Gladengveien – Retning Hasle",
+            "lat": 59.9199,
+            "lng": 10.794126
+        },
+        {
+            "id": 32954,
+            "name": "Hasle – Retning Økernveien",
+            "lat": 59.923478,
+            "lng": 10.792517
+        },
+        {
+            "id": 32957,
+            "name": "Karihaugen – retning Oslo bussterminal",
+            "lat": 59.937621,
+            "lng": 10.926872
+        },
+        {
+            "id": 32958,
+            "name": "Politihuset – retning Nydalen",
+            "lat": 59.910286,
+            "lng": 10.767924
+        },
+        {
+            "id": 32959,
+            "name": "Stensberggata – retning Nydalen",
+            "lat": 59.922607,
+            "lng": 10.74108
+        },
+        {
+            "id": 32960,
+            "name": "Torshov – Retning Galgeberg",
+            "lat": 59.935039,
+            "lng": 10.76455
+        },
+        {
+            "id": 32963,
+            "name": "Torshovparken – Retning Skøyen/Nydalen",
+            "lat": 59.93339,
+            "lng": 10.769147
+        },
+        {
+            "id": 32964,
+            "name": "Ullevål sykehus – retning Majorstuen",
+            "lat": 59.936162,
+            "lng": 10.734769
+        },
+        {
+            "id": 32966,
+            "name": "Vålerenga – retning Galgeberg",
+            "lat": 59.908691,
+            "lng": 10.78609
+        },
+        {
+            "id": 32967,
+            "name": "Vigelandsparken – retning Frogner plass",
+            "lat": 59.924451,
+            "lng": 10.707727
+        },
+        {
+            "id": 33102,
+            "name": "Ullerud – retning Drøbak",
+            "lat": 59.666952,
+            "lng": 10.641463
+        },
+        {
+            "id": 33237,
+            "name": "Tøyengata – Retning Helsfyr",
+            "lat": 59.912342,
+            "lng": 10.764292
+        },
+        {
+            "id": 33238,
+            "name": "Tøyengata – Retning Nydalen",
+            "lat": 59.91236,
+            "lng": 10.764732
+        },
+        {
+            "id": 36475,
+            "name": "Biermanns gate – trikk, retning sentrum",
+            "lat": 59.930595,
+            "lng": 10.761103
+        },
+        {
+            "id": 33493,
+            "name": "Lørenskog sentrum (plf 2)",
+            "lat": 59.927864,
+            "lng": 10.955134
+        },
+        {
+            "id": 33495,
+            "name": "Lørenskog sentrum (plf 3)",
+            "lat": 59.928056,
+            "lng": 10.954539
+        },
+        {
+            "id": 33404,
+            "name": "Oslo bussterminal",
+            "lat": 59.911162,
+            "lng": 10.759577
+        }
+    ]
+}
