@@ -16,7 +16,7 @@ export function Navbar({ totalPois, completedPois, geolocation }: NavbarProps) {
 	return (
 		<nav className="navbar padding-side">
 			<div className="navbar-top">
-				<span className="navbar-title">Project Name</span>
+				<span className="navbar-title">Skjermrunde</span>
 				<div className="navbar-actions">
 					<button onClick={() => navigate('/report')} className={'report-btn-style'}>
 						<svg viewBox="0 0 24 24" className={'svg-style'}>
